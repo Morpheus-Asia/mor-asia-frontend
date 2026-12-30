@@ -113,7 +113,7 @@ export function Footer() {
           </svg>
         </a>
         <a
-          href="https://t.me/MorpheusAsia"
+          href="https://discord.com/invite/ztPxPwwMuA"
           target="_blank"
           rel="noopener noreferrer"
           style={{

@@ -4,6 +4,7 @@ import { Box, Container, Heading, Text, VStack, HStack, Spinner, Button, Input, 
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
+import { isFormClosed } from "morpheus-asia/lib/closed-forms";
 
 interface QuestionBoolean {
   id: number;
@@ -61,6 +62,7 @@ interface CombinedQuestion {
 export default function FormPage() {
   const params = useParams();
   const slug = params.slug as string;
+  const closed = isFormClosed(slug);
   
   const [form, setForm] = useState<Form | null>(null);
   const [loading, setLoading] = useState(true);
@@ -95,10 +97,10 @@ export default function FormPage() {
       }
     }
 
-    if (slug) {
+    if (slug && !closed) {
       fetchForm();
     }
-  }, [slug]);
+  }, [slug, closed]);
 
   // Combine and sort all questions by Order
   const getAllQuestions = (): CombinedQuestion[] => {
@@ -223,6 +225,23 @@ export default function FormPage() {
   };
 
   const questions = getAllQuestions();
+
+  if (closed) {
+    return (
+      <Box as="main" position="relative" minH="100vh" pt={{ base: "2rem", md: "3rem" }} pb="4rem">
+        <Container maxW="800px" px={{ base: "1rem", md: "2rem" }}>
+          <VStack gap="1.5rem" align="center" py="4rem" textAlign="center">
+            <Heading as="h1" fontSize={{ base: "1.75rem", md: "2.5rem" }} color="white">
+              Applications are not open yet
+            </Heading>
+            <Text fontSize={{ base: "1rem", md: "1.25rem" }} color="rgba(255, 255, 255, 0.8)">
+              Please check back later.
+            </Text>
+          </VStack>
+        </Container>
+      </Box>
+    );
+  }
 
   if (loading) {
     return (

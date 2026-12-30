@@ -215,8 +215,8 @@ export default function MORTokenPage() {
                   lineHeight="1.7"
                   fontFamily="'Helvetica Neue', Helvetica, sans-serif"
                 >
-                  MOR follows a fair launch model with no pre-mine or VC allocation. Tokens are 
-                  distributed to community members, builders, compute providers, and capital contributors.
+                  MOR follows a fair launch model with no pre-mine or VC allocation. New MOR goes to 
+                  capital providers, compute providers, coders and builders.
                 </Text>
               </Box>
             </Grid>
@@ -251,7 +251,7 @@ export default function MORTokenPage() {
                   </Text>
                 </HStack>
                 <Text fontSize="1.125rem" color="white" lineHeight="1.7" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
-                  Contributors who provide stETH to bootstrap protocol-owned liquidity
+                  People who deposit supported assets and give the network its liquidity
                 </Text>
               </Box>
 
@@ -270,7 +270,7 @@ export default function MORTokenPage() {
                   </Text>
                 </HStack>
                 <Text fontSize="1.125rem" color="white" lineHeight="1.7" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
-                  Node operators providing computational resources for AI inference
+                  Operators who provide the computing power for AI requests
                 </Text>
               </Box>
 
@@ -282,14 +282,33 @@ export default function MORTokenPage() {
               >
                 <HStack justify="space-between" mb="0.5rem">
                   <Text fontSize="1.25rem" fontWeight="bold" color="white" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
-                    Community Builders
+                    Coders
                   </Text>
                   <Text fontSize="1.25rem" fontWeight="bold" color="#1fdc8f" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
                     24%
                   </Text>
                 </HStack>
                 <Text fontSize="1.125rem" color="white" lineHeight="1.7" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
-                  Developers building applications, tools, and integrations on Morpheus
+                  Developers who contribute code to the open-source Morpheus software
+                </Text>
+              </Box>
+
+              <Box
+                p="1.5rem"
+                bg="rgba(255, 255, 255, 0.03)"
+                borderLeft="4px solid #1fdc8f"
+                borderRadius="8px"
+              >
+                <HStack justify="space-between" mb="0.5rem">
+                  <Text fontSize="1.25rem" fontWeight="bold" color="white" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
+                    Builders
+                  </Text>
+                  <Text fontSize="1.25rem" fontWeight="bold" color="#1fdc8f" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
+                    24%
+                  </Text>
+                </HStack>
+                <Text fontSize="1.125rem" color="white" lineHeight="1.7" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
+                  Teams that build apps, tools and communities on Morpheus
                 </Text>
               </Box>
 
@@ -308,7 +327,7 @@ export default function MORTokenPage() {
                   </Text>
                 </HStack>
                 <Text fontSize="1.125rem" color="white" lineHeight="1.7" fontFamily="'Helvetica Neue', Helvetica, sans-serif">
-                  Reserved for network security and protecting user funds
+                  Set aside to protect the network and its users
                 </Text>
               </Box>
             </VStack>
@@ -454,6 +473,28 @@ export default function MORTokenPage() {
             >
               Purchase MOR tokens on your preferred exchange and join the decentralized AI revolution.
             </Text>
+            <Text
+              fontSize="1.125rem"
+              color="white"
+              lineHeight="1.8"
+              mb="2.5rem"
+              maxW="800px"
+              mx="auto"
+              fontFamily="'Helvetica Neue', Helvetica, sans-serif"
+            >
+              MOR exists on Ethereum, Arbitrum and Base. To stake with Morpheus Asia you need MOR on 
+              Base, because our staking dashboard runs there. Always check the token address against the{" "}
+              <Link
+                href="https://gitbook.mor.org/faqs/mor-token-and-liquidity"
+                target="_blank"
+                rel="noopener noreferrer"
+                color="#1fdc8f"
+                textDecoration="underline"
+              >
+                official list
+              </Link>
+              {" "}before you swap.
+            </Text>
             <HStack justify="center" gap="1.5rem" flexWrap="wrap">
               <Link
                 href="https://www.coinbase.com/price/morpheus"
@@ -482,7 +523,7 @@ export default function MORTokenPage() {
                 </Box>
               </Link>
               <Link
-                href="https://app.uniswap.org/explore/tokens/arbitrum/0x092baadb7def4c3981454dd9c0a0d7ff07bcfc86"
+                href="https://app.uniswap.org/explore/tokens/base/0x7431ada8a591c955a994a21710752ef9b882b8e3"
                 target="_blank"
                 rel="noopener noreferrer"
                 _hover={{ textDecoration: 'none' }}

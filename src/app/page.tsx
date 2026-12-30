@@ -1,7 +1,7 @@
 'use client';
 
 import Image from "next/image";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Box, Container, Heading, Text, Grid, VStack, Button, HStack, Link } from "@chakra-ui/react";
 import { Tooltip } from "../components/ui/tooltip";
 import { FaXTwitter } from "react-icons/fa6";
@@ -10,7 +10,7 @@ import { FaDiscord, FaInstagram, FaYoutube, FaTelegram } from "react-icons/fa6";
 
 interface FAQItem {
   question: string;
-  answer: string;
+  answer: ReactNode;
 }
 
 const faqs: FAQItem[] = [
@@ -24,7 +24,7 @@ const faqs: FAQItem[] = [
   },
   {
     question: "How can I earn MOR tokens?",
-    answer: "You can earn MOR tokens by contributing to the network in various ways: stake stETH as a capital provider, contribute code to the protocol, provide compute resources to run AI agents, or build applications and content for the community."
+    answer: "The network gives new MOR to four groups: people who provide capital, people who provide computing power, coders who improve the Morpheus software, and builders who create apps and communities. How much you receive depends on your contribution and on how many others take part, so it changes from day to day."
   },
   {
     question: "What is Morpheus Asia?",
@@ -32,7 +32,19 @@ const faqs: FAQItem[] = [
   },
   {
     question: "How do I get started with Morpheus?",
-    answer: "Start by joining our community channels on Telegram and Discord. Explore our Learn section for documentation and tutorials. If you're a developer, check out the SDK and API documentation. If you want to contribute capital or compute, visit our Invest section."
+    answer: (
+      <>
+        Say hello in our{" "}
+        <Link href="https://t.me/MorpheusAsia" target="_blank" rel="noopener noreferrer" color="#1fdc8f" textDecoration="underline">Telegram group</Link>
+        {" "}or on{" "}
+        <Link href="https://discord.com/invite/ztPxPwwMuA" target="_blank" rel="noopener noreferrer" color="#1fdc8f" textDecoration="underline">Discord</Link>
+        . If you are new, start with the{" "}
+        <Link href="/learn/getting-started/introduction" color="#1fdc8f" textDecoration="underline">Introduction</Link>
+        . If you write code, go to{" "}
+        <Link href="/learn/developers/start-developing-with-morpheus" color="#1fdc8f" textDecoration="underline">Build With Morpheus</Link>
+        .
+      </>
+    )
   },
   {
     question: "What are Smart Agents?",
